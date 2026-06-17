@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TrendMart",
+  "description": "TrendMart eCommerce App with AI Assistant \u0026 Persistent Cart",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
